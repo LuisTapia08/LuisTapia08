@@ -39,6 +39,26 @@ Suporte a sistemas internos, validação de documentos digitais e acompanhamento
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=00FF66"/>
 
+## 🏢 Projetos corporativos · RA Tecnologia
+
+Contribuo para o desenvolvimento de produtos corporativos do setor jurídico em equipe, com entregas em **frontend, backend, APIs, banco de dados, testes automatizados e experiência do usuário**. As funcionalidades abaixo são respaldadas por commits do meu histórico.
+
+### ⚖️ [LexHub Platform](https://github.com/RA-TECNOLOGIA-AM/lexhub-platform) · Plataforma de gestão e dashboards
+
+Contribuí para a **API pública de integração**, implementando emissão e rotação de tokens, gestão de chaves e permissões, rotas em **FastAPI**, componentes administrativos em **React/TypeScript** e testes automatizados. Também trabalhei com auditoria, exportação de dados, navegação e experiência do usuário em uma plataforma multi-organização.
+
+`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Supabase`  
+🔎 [Ver contribuição: API pública](https://github.com/RA-TECNOLOGIA-AM/lexhub-platform/commit/dfd8afa83f1beab50c0a485fe330ffcdb475bd35)
+
+### 🧮 LEXCALCULATOR · Plataforma de cálculos jurídicos
+
+Contribuí para a **separação de cálculos por unidade**, gestão de usuários, cargos e solicitações de acesso, geração de relatórios e documentos por modelo de unidade, além de melhorias em histórico, tickets, notificações e UX. Atuação em **React**, APIs, **Supabase**, migrações SQL e testes.
+
+`React` `JavaScript` `Supabase` `SQL` `Vitest`  
+*Repositório privado da equipe — código e informações internas não divulgados.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=00FF66"/>
+
 ## 🚀 Projetos em destaque
 
 ### 🚗 [Bot Consultor de Multas](https://github.com/LuisTapia08/BOT-CONSULTOR-DE-MULTAS-AM-) · *em desenvolvimento*
